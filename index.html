@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">My Portfolio</h1>
+            <ul class="nav-links">
+                <li><a href="#home">ホーム</a></li>
+                <li><a href="#about">自己紹介</a></li>
+                <li><a href="#projects">プロジェクト</a></li>
+                <li><a href="#contact">お問い合わせ</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>ようこそ！</h2>
+            <p>開発者のポートフォリオサイトです</p>
+            <button class="cta-button">詳しく見る</button>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>自己紹介</h2>
+        <p>フロントエンド開発に興味があり、モダンなウェブサイトの構築に取り組んでいます。</p>
+        <div class="skills">
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Git</span>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>プロジェクト</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <h3>プロジェクト1: ポートフォリオサイト</h3>
+                <p>モダンなデザインのポートフォリオサイト。HTML、CSS、JavaScriptで構築。</p>
+                <a href="#" class="project-link">詳細を見る →</a>
+            </div>
+            <div class="project-card">
+                <h3>プロジェクト2: Webアプリケーション</h3>
+                <p>JavaScriptを使用したインタラクティブなウェブアプリケーション。</p>
+                <a href="#" class="project-link">詳細を見る →</a>
+            </div>
+            <div class="project-card">
+                <h3>プロジェクト3: デザイン実験</h3>
+                <p>最新のCSS技術を使用した実験的なデザインプロジェクト。</p>
+                <a href="#" class="project-link">詳細を見る →</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>お問い合わせ</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="お名前" required>
+            <input type="email" placeholder="メールアドレス" required>
+            <textarea placeholder="メッセージ" rows="5" required></textarea>
+            <button type="submit" class="submit-button">送信</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
